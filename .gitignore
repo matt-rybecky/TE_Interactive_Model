@@ -1,0 +1,54 @@
+# Data directories - exclude user data from repository
+data/
+archive/
+output_plots/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Embedded repositories - users must clone separately
+NPEET/
+
+# Test data (if any)
+test_data/
+*.csv
+*.h5
+*.hdf5
+*.nc
+
+# Jupyter notebooks (if any)
+.ipynb_checkpoints/
+
+# Configuration files with local paths
+config.ini
+settings.json
